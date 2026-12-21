@@ -1,0 +1,4 @@
+Test Case ID: TC001
+Test Scenario: Verify login functionality
+Expected Result: User should login successfully
+Status: Pending
